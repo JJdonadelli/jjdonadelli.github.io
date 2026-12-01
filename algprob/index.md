@@ -1,3 +1,7 @@
+[[Conceitos]](https://docs.google.com/spreadsheets/d/e/2PACX-1vSBWN-sPD0HdbiTEDyfTuKnWm_i2NNnbZV_XJO9C5xwET4tAgtSvYu235RCeqKj09EYtFqYbBQQaela/pubhtml?gid=1360255026&single=true)
+
+Sub dia 04/12. Enviar email se pretende fazer a prova, dizendo qual delas.
+
 <div style="text-align:center; color:#006080; font-size:32px;">
 MCZA035-17 Algoritmos Probabilísticos<br>
 <span style="color:initial;font-size:22px;">2026-3</span>
@@ -71,8 +75,8 @@ Revisão de probabilidade discreta. Exemplos de algoritmos aleatorizados: Algori
 | **8**  | Prova                                                        | Hashing 2-universal; desaleatorização de maxcut              | Mitzenmacher & Upfal, Cap. 4,15                              | [Notas de aula](semana06.pdf) e [exercícios](lista5.pdf).    |
 | **9**  | Desaleatorização                                             | O método das esperanças condicionais.  Aproximações para max-sat e max-cut, desaleatorização. | Motwani & Raghavan 5.6 <br/>Mitzenmacher & Upfal, 6.3        | Notas de aula, [slides](esperancas_condicionais.pdf)  e [exercícios](lista6.pdf) |
 | **10** | Aproximação, Relaxação e Arredondamento aleatório            | O algoritmo 0,87-aproximativo de Goemans-Willianson para maxcut | [Improved Approximation Algorithms for Maximum Cut and Satisfiability Problems Using Semidefinite Programming](https://math.mit.edu/~goemans/PAPERS/maxcut-jacm.pdf) | [Notas de aula](semana10.pdf), [slides](relaxacao.pdf) , e [exercícios](lista7.pdf). |
-| **11** | Aproximação, Relaxação e Arredondamento aleatório            | cont. de Goemans-Willianson para maxcut.<br/>0,75-aprox para max-sat |                                                              |                                                              |
-| **12** | **Prova** e **Sub**                                          | —                                                            | —                                                            | —                                                            |
+| **11** | Aproximação, Relaxação e Arredondamento aleatório.<br/>**Prova** | cont. de Goemans-Willianson para maxcut.<br/>0,75-aprox para max-sat |                                                              |                                                              |
+| **12** | Aula e **Sub**                                               | Classes de complexidade                                      | —                                                            | [slides](complexidade.pdf)                                   |
 | **13** | **Avaliação recuperativa** em **11/12**                      | Todo conteúdo                                                | —                                                            | —                                                            |
 
 [NOTAS DE AULA](algale.pdf) (contruída no decorrer da disciplina)

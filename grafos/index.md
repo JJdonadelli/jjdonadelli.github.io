@@ -1,5 +1,8 @@
 [[Conceitos](https://docs.google.com/spreadsheets/d/e/2PACX-1vQCwlEi_4KVM52HCOminPuTi6hBy2sgRmhsbgYUA07fRNjPWXP37tPpuYX2fVwZSOnLCGjOcEyEtUk9/pubhtml?gid=692641240&single=true)] 
 
+Sub 03/12 pra quem perdeu prova por motivo previsto em regimento com devida comprovação.
+Enviar email ATÉ 02/12 AS 12H confirmando o interesse, dizendo se é P1 ou P2.
+
 <div style="text-align:center; color:#006080; font-size:32px;">
 MCCC003-23 Algoritmos em Grafos<br>
 <span style="color:initial;font-size:22px;">2026-3</span>
