@@ -1,15 +1,15 @@
 [[Conceitos](https://docs.google.com/spreadsheets/d/e/2PACX-1vQCwlEi_4KVM52HCOminPuTi6hBy2sgRmhsbgYUA07fRNjPWXP37tPpuYX2fVwZSOnLCGjOcEyEtUk9/pubhtml?gid=692641240&single=true)] 
 
-Sub 03/12 pra quem perdeu prova por motivo previsto em regimento com devida comprovação.
-Enviar email ATÉ 02/12 AS 12H confirmando o interesse, dizendo se é P1 ou P2.
+REC 08/12 pra quem fechou com D ou F
 
 <div style="text-align:center; color:#006080; font-size:32px;">
 MCCC003-23 Algoritmos em Grafos<br>
 <span style="color:initial;font-size:22px;">2026-3</span>
 </div><div style="font-size: 20px; text-align: center;">
-    <a href="http://hostel.ufabc.edu.br/~jair.donadelli">Jair Donadelli</a> --- jair.donadelli&#64;ufabc.edu.br --- Sala 546 Torre 2 Bloco A<br>
+    <a href="https://jjdonadelli.github.io">Jair Donadelli</a> --- jair.donadelli&#64;ufabc.edu.br --- Sala 546 Torre 2 Bloco A<br>
     3ª 8h00 sala A-102-0 e 5ª 10h00 sala A-102-0 
 </div> 
+
 
 ------
 
@@ -53,6 +53,10 @@ Revisão da terminologia básica de Teoria dos Grafos. Noções de análise de a
 
 ------
 
+[NOTAS DE AULA](https://drive.google.com/file/d/1ycTq6qfkieZTgGwgEyOdwX1i4octg12d/view?usp=sharing) 
+
+------
+
 ## **Programação da disciplina**
 
 ![image-20260806182003853](./image-20260806182003853-1787665274058-1.png)
@@ -76,8 +80,6 @@ Revisão da terminologia básica de Teoria dos Grafos. Noções de análise de a
 | **11** | Fluxo máximo                                         | algoritmo de Ford-Fulkerson; teorema fluxo máximo e corte mínimo |                                        |                                                              |
 | **12** | **P2** e **Sub**                                     |                                                              |                                        |                                                              |
 | **13** | **Avaliação recuperativa**                           |                                                              |                                        |                                                              |
-
-[NOTAS DE AULA](NOTAS.pdf) em único arquivo pdf (contruída no decorrer da disciplina)
 
 ### Atendimento
 
